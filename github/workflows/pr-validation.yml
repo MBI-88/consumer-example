@@ -56,3 +56,7 @@ jobs:
             ${{ env.DOCKERHUB_USERNAME }}/dominus-consumer:latest
           build-args:
             GITHUB_TOKEN=${{ secrets.PROTO_TOKEN }}
+
+
+
+            
